@@ -1,7 +1,7 @@
 ## Hi there 👋
 
 # 💫 About Me:
-💻 Former Testing Professional at Infosys with 5.9 years of experience including 🌐 Web Service Testing, 🖥️ Mainframe Testing, and 📊 ETL Testing<br>📅 Quit my job in May 2019<br><br>🎓 Completed Data Analyst course with Trainity<br>🤖 Currently joined AI & DS course with HOPEAI and exploring through ✍️ assignments & 📂 projects<br><br>✅ Completed ML concepts & DS Univariate Analysis<br>🔍 Currently working on DS Bivariate Analysis
+💻 Former Testing Professional at Infosys with 5.9 years of experience including 🌐 Web Service Testing, 🖥️ Mainframe Testing, and 📊 ETL Testing<br>📅 Quit my job in May 2019<br><br>🎓 Completed Data Analyst course with Trinity<br>🤖 Currently joined AI & DS course with HOPEAI and exploring through ✍️ assignments & 📂 projects<br><br>✅ Completed ML concepts & DS Univariate Analysis<br>🔍 Currently working on DS Bivariate Analysis
 
 
 ## 🌐 Socials:
